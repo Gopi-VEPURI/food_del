@@ -1,0 +1,96 @@
+.add{
+     border: 1px solid;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: fit-content;
+    margin-top: 100px;
+    padding: 150px;
+    border-radius: 35px;
+    width: 50%;
+    margin-left: 150px;
+}
+.add:hover{
+    box-shadow: 35px 0px 100px green;
+
+}
+.add form{
+    gap: 30px;
+    width:100%
+}
+
+.add p{
+    font-size: 35px;
+    font-weight: 600;
+}
+.add-img-upload img{
+    width: 33%;
+    cursor: pointer;
+}
+
+.add input{
+    height: 70px;
+    font-size: 35px;
+    padding: 10px;
+}
+.add-category select{
+    height: 70px;
+    font-size: 40px;
+    font-weight:500;
+    padding: 10px;
+
+}
+.add-category select option{
+    padding: 10px;
+    font-size: 40px;
+
+}
+
+.add input::placeholder{
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.add textarea{
+    height: 300px;
+    border-radius: 15px;
+    font-size:30px;
+    scrollbar-width: none;
+    padding: 25px;
+}
+
+.add-price input{
+    font-size: 30px;
+    padding: 10px;
+}
+
+.add-price  input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+/* .add-category-price{
+    display: flex;
+    gap: 30px;
+} */
+.add-btn{
+    /* max-width: 120px;
+    border: none;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    cursor: pointer; */
+
+    max-width: 150px;
+    border: double;
+    padding: 25px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.add-btn:hover{
+    color: black;
+    background-color: blanchedalmond;
+    transition:background-color 0.5s ease;
+}

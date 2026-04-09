@@ -1,0 +1,153 @@
+
+.cartContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  min-height: 85vh;
+}
+
+.emptyCartMessage {
+  text-align: center;
+  padding: 50px;
+}
+
+.emptyCartMessage img {
+  width: 845px;
+  height: 708px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border-radius: 50%;
+}
+.emptyCartMessage img:hover {
+    width: 900px;
+    height: 800px;
+}
+.emptyCartMessage h2 {
+  font-size: 3.8em;
+  color: #333;
+}
+
+.emptyCartMessage p {
+  font-size: 3.2em;
+  color: #666;
+}
+
+.cartSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  max-width: 1500px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 15px;
+  gap: 25px;
+}
+
+.cartImage {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.carttextBox {
+  font-size: 3em;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.cartSection h2 {
+  font-size: 3em;
+  color: #666;
+}
+
+.addtocartbtn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 20px 40px;
+  font-size: 2em;
+  cursor: pointer;
+  border-radius: 15px;
+  transition: background-color 0.3s;
+}
+
+.addtocartbtn:hover {
+  background-color: #45a049;
+}
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;  
+}
+
+.decrement, .increment {
+  background-color: #ff5c5c; 
+  border: none;
+  color:black;
+  font-size: 4.5rem;
+  padding: -1px;
+  cursor: pointer;
+  border-radius: 2px;
+  width: 90px;  
+  height: 45px;  
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.decrement:hover, .increment:hover {
+  background-color:red; 
+}
+
+.increment {
+  background-color: lightgreen;
+}
+
+.increment:hover {
+  background-color: darkgreen; 
+}
+.removeButton {
+  background-color: #f44336; 
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.removeButton:hover {
+  background-color: #e53935; 
+}
+
+@media (max-width: 768px){}
+  .cartContainer {
+    padding: 10px;
+  }
+  .cartImage {
+    width: 80px;
+    height: 80px;
+  }
+
+  .carttextBox {
+    font-size: 1.3em;
+  }
+
+  .cartSection h2 {
+    font-size: 1em;
+  } 
+
+
+
+  

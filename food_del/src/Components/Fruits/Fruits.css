@@ -1,0 +1,72 @@
+   .fruitSection {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+  }
+  
+  .fruitCard {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 500px;
+    height: 1033px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .fruitCard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .imgBox {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+  }
+  
+  .proImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .textBox {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 3.6rem;
+    margin: 10px 0;
+    color: #333;
+  }
+  
+  p {
+    font-size: 2.4rem;
+    margin: 10px 0;
+    color: #666;
+  }
+  
+  h1 {
+    font-size: 40px;
+    color: #2c8b38; /* Greenish color for prize */
+    margin: 10px 0;
+  }
+  
+  .readMoreBtn {
+    background: none;
+    color: #007bff;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 2rem;
+    margin-top: 10px;
+  }
+  
+  .readMoreBtn:hover {
+    color: #0056b3;
+  }
+  
